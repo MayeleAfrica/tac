@@ -1,4 +1,4 @@
-# Complément à l'environnement du cours installé avec uv sync --frozen
+
 transformers==4.57.6
 sentencepiece==0.2.3
 tokenizers==0.22.2
